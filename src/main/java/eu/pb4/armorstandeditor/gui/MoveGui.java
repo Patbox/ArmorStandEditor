@@ -132,7 +132,7 @@ public class MoveGui extends BaseWorldGui {
             var delta = slot - current;
 
             if (current == 3) {
-                this.context.moveRotationDelta = Mth.clamp(this.context.moveRotationDelta + delta, 0, 360);
+                this.context.moveRotationDelta = Math.clamp(this.context.moveRotationDelta + delta, 0, 360);
                 this.player.sendSystemMessage(TextUtils.gui("action.move.rotate.set", this.context.moveRotationDelta), true);
             } else {
                 double value;
@@ -142,7 +142,7 @@ public class MoveGui extends BaseWorldGui {
                     value = ((int) (this.context.moveBlockDelta * 10d + delta)) / 10d;
                 }
 
-                this.context.moveBlockDelta = Mth.clamp(value, 0, 5);
+                this.context.moveBlockDelta = Math.clamp(value, 0, 5);
                 this.player.sendSystemMessage(TextUtils.gui("action.move.set", this.context.moveBlockDelta), true);
 
             }

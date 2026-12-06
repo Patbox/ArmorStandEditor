@@ -44,7 +44,7 @@ public class ScaleSetGui extends BaseAnvilGui {
         super.onInput(input);
         try {
             var cfg = ConfigManager.getConfig().configData;
-            this.scaleValue = Mth.clamp(Float.parseFloat(input), cfg.minimumScaleValue, cfg.maximalScaleValue);
+            this.scaleValue = Math.clamp(Float.parseFloat(input), cfg.minimumScaleValue, cfg.maximalScaleValue);
             updateSlot2();
         } catch (Throwable ignored) {
             ItemStack stack2 = Items.SNOWBALL.getDefaultInstance();

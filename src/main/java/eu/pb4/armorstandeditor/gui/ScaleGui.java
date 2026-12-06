@@ -87,7 +87,7 @@ public class ScaleGui extends BaseWorldGui {
                 value = ((int) (this.context.scaleDelta * 10d + delta)) / 10d;
             }
 
-            this.context.scaleDelta = Mth.clamp(value, 0, 8);
+            this.context.scaleDelta = Math.clamp(value, 0, 8);
             this.player.sendSystemMessage(TextUtils.gui("action.scale.set_change", this.context.scaleDelta), true);
             this.playSound(SoundEvents.NOTE_BLOCK_HAT, 0.5f, 1f);
             this.player.connection.send(new ClientboundSetHeldSlotPacket(this.selectedSlot));
@@ -104,7 +104,7 @@ public class ScaleGui extends BaseWorldGui {
             return;
         }
         var conf = ConfigManager.getConfig().configData;
-        setScale(Mth.clamp(v + this.context.armorStand.getScale(), conf.minimumScaleValue, conf.maximalScaleValue));
+        setScale(Math.clamp(v + this.context.armorStand.getScale(), conf.minimumScaleValue, conf.maximalScaleValue));
     }
 
     @Override

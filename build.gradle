@@ -1,5 +1,5 @@
 plugins {
-	id 'net.fabricmc.fabric-loom' version '1.15.+'
+	id 'net.fabricmc.fabric-loom' version '1.19.+'
 	id 'maven-publish'
 	id "me.modmuss50.mod-publish-plugin" version "2.2.0"
 }
@@ -32,10 +32,9 @@ dependencies {
 	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
 
 	implementation include('xyz.nucleoid:server-translations-api:3.2.0+26.3')
-	implementation include("eu.pb4:sgui:2.2.0+26.3")
+	implementation include("eu.pb4:sgui:2.3.0+26.4")
 	implementation include("eu.pb4:common-protection-api:2.0.0")
-	implementation include("eu.pb4:player-data-api:0.11.0+26.2")
-	compileOnly "me.lucko:fabric-permissions-api:0.7.0"
+	implementation include("eu.pb4:player-data-api:0.12.0+26.4")
 
 	//modRuntime "com.github.SuperCoder7979:databreaker:0.2.6"
 	//modCompileOnly('xyz.nucleoid:disguiselib-fabric:1.2.2')

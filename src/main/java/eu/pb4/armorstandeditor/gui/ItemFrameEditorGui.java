@@ -34,7 +34,7 @@ public class ItemFrameEditorGui extends SimpleGui {
 
         this.setTitle(TextUtils.gui("item_frame_title"));
 
-        this.setSlot(0, new Slot(inventory, 0, 0, 0));
+        this.setSlot(0, new Slot(inventory, 0, 0, 0, Slot.Section.EQUIPMENT));
         this.setSlot(1, empty);
 
         this.setSlot(2, new GuiElementBuilder(ifa.getFixed() ? Items.STAINED_GLASS_PANE.green() : Items.STAINED_GLASS_PANE.red())

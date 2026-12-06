@@ -41,7 +41,7 @@ public class InventoryEditGui extends BaseChestGui {
 
         ArmorStandInventory inventory = new ArmorStandInventory(this.context.armorStand);
         for (int x = 0; x < inventory.getContainerSize(); x++) {
-            this.setSlot(x, new Slot(inventory, x, 0, 0));
+            this.setSlot(x, new Slot(inventory, x, 0, 0, Slot.Section.EQUIPMENT));
             ArmorStand ae = context.armorStand;
             ArmorStandEntityAccessor asea = (ArmorStandEntityAccessor) ae;
             boolean isUnlocked = isSlotUnlocked(ae, ArmorStandInventory.getEquipmentSlot(x));

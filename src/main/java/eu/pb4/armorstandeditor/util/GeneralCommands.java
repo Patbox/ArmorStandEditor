@@ -1,17 +1,16 @@
 package eu.pb4.armorstandeditor.util;
 
-import com.mojang.brigadier.arguments.StringArgumentType;
 import com.mojang.brigadier.context.CommandContext;
 import com.mojang.brigadier.exceptions.CommandSyntaxException;
 import eu.pb4.armorstandeditor.GenericModInfo;
 import eu.pb4.armorstandeditor.config.ArmorStandPreset;
 import eu.pb4.armorstandeditor.config.ConfigManager;
-import me.lucko.fabric.api.permissions.v0.Permissions;
 import net.fabricmc.fabric.api.command.v2.CommandRegistrationCallback;
 import net.minecraft.ChatFormatting;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;
 import net.minecraft.commands.arguments.EntityArgument;
+import net.minecraft.commands.arguments.StringArgument;
 import net.minecraft.commands.arguments.selector.EntitySelector;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.nbt.CompoundTag;
@@ -44,14 +43,14 @@ public class GeneralCommands {
                                             .executes(GeneralCommands::giveTool)
                             ))
                             .then(literal("save-preset")
-                                    .then(Commands.argument("id", StringArgumentType.word())
-                                            .then(Commands.argument("name", StringArgumentType.greedyString())
+                                    .then(Commands.argument("id", StringArgument.word())
+                                            .then(Commands.argument("name", StringArgument.greedyString())
                                                     .requires(FabricPermissionBridge.require(Identifier.fromNamespaceAndPath("armor_stand_editor", "command/save_preset"), PermissionLevel.GAMEMASTERS))
                                                     .executes(GeneralCommands::savePreset)
                                             )
                                     ))
                             .then(literal("delete-preset")
-                                    .then(Commands.argument("id", StringArgumentType.word())
+                                    .then(Commands.argument("id", StringArgument.word())
                                             .requires(FabricPermissionBridge.require(Identifier.fromNamespaceAndPath("armor_stand_editor", "command/delete_preset"), PermissionLevel.GAMEMASTERS))
                                             .executes(GeneralCommands::deletePreset)
                                     ))

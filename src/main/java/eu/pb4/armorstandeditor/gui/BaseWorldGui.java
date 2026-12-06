@@ -97,7 +97,7 @@ public abstract class BaseWorldGui extends HotbarGui {
 
     @Override
     public void setSelectedSlot(int value) {
-        this.selectedSlot = Mth.clamp(value, 0, 8);
+        this.selectedSlot = Math.clamp(value, 0, 8);
     }
 
     protected void playClickSound() {

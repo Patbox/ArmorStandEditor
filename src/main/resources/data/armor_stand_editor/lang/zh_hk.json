@@ -52,6 +52,7 @@
   "gui.armor_stand_editor.action.rotate": "旋转 %s 度",
   "gui.armor_stand_editor.action.rotate.set": "当前: %s 度",
   "gui.armor_stand_editor.property.invisible": "隐身: %s",
+  "gui.armor_stand_editor.property.invulnerable": "无脆弱者： %s",
   "gui.armor_stand_editor.property.no_gravity": "无重力: %s",
   "gui.armor_stand_editor.property.arms": "显示手臂: %s",
   "gui.armor_stand_editor.property.hide_base": "隐藏底座: %s",

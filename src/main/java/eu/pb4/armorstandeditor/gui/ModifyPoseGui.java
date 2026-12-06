@@ -87,7 +87,7 @@ public class ModifyPoseGui extends BaseWorldGui {
 
             var delta = slot - current;
 
-            this.context.rotationDelta = Mth.clamp(this.context.rotationDelta + delta, 0, 360);
+            this.context.rotationDelta = Math.clamp(this.context.rotationDelta + delta, 0, 360);
             this.player.sendSystemMessage(TextUtils.gui("action.rotate.set", this.context.rotationDelta), true);
 
             this.playSound(SoundEvents.NOTE_BLOCK_HAT, 0.5f, 1f);
